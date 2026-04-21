@@ -1,0 +1,5 @@
+services:
+  kokoro:
+    build: .
+    volumes:
+      - ./output:/app/output
